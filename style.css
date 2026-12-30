@@ -1,0 +1,24 @@
+body{
+    background:rgb(190, 230, 193);
+}
+#social{
+    background: linear-gradient(135deg,rgb(181, 207, 185),rgb(77, 103, 73),rgb(16, 48, 31));
+}
+.head{
+    font-weight: 700;
+    margin-top:5px;
+}
+.media{
+    border:2px solid rgb(239, 178, 64);
+    border-radius:4px;
+    padding: 14px 18px;
+    margin-right:17px;
+    background:transparent;
+    text-align: left;
+
+
+}
+.media h3{
+    font-size:16px;
+    font-weight: 600;
+}
